@@ -1,1 +1,2 @@
-# El-tr-fico-urbano-en-1895
+# El-tráfico-urbano-en-1895
+El tráfico urbano y hacia la región suburbana inmediata fue, pues, una de las preocupaciones permanentes de las empresas; debe admitirse que el recorrido medio de 39 km por pasajero está influido por las grandes masas de población que ya se desplazan diariamente hacia el centro de la ciudad y que, si aún esa cifra tenía tal magnitud, ello se debe al hecho de que entre la periferia de la zona edificada dentro de la ciudad y sus límites administrativos se extendía un dilatado baldío. 
